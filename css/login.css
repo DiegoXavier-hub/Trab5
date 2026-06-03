@@ -1,0 +1,37 @@
+body {
+    display: table-cell;
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    background: #ddd;
+    color: #555;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.2rem;
+    vertical-align: middle;
+}
+
+main {
+    max-width: 300px;
+    margin: 0 auto;
+    padding: 32px 36px;
+    background: #fff;
+    border: 1px solid #cfcfcf;
+    border-radius: 8px;
+    box-shadow: 0 0 16px #aaa;
+}
+
+input,
+button {
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 8px;
+    padding: 8px;
+    border: 1px solid #bdbdbd;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+}
+
+input:focus {
+    outline: none;
+    box-shadow: 0 0 8px #aaa;
+}
